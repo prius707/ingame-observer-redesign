@@ -2,9 +2,8 @@
 
 Built output only — do not edit here. Source: the `redesign` branch of
 [prius707/ingame-observer](https://github.com/prius707/ingame-observer/tree/redesign)
-(`5dc1517`), deployed with `bash scripts/deploy-preview.sh`.
+(`50e5107`), deployed with `bash scripts/deploy-preview.sh`.
 
-Served at https://redesign.ingame.observer/ by GitHub Pages (branch `main`). Every page is
+Served at https://prius707.github.io/redesign/ by GitHub Pages (branch `main`). Every page is
 `noindex`; canonical URLs point at the live site, https://ingame.observer/.
-Safe to delete this repo (and the `redesign` DNS record) once the preview
-is no longer needed.
+Safe to delete this repo once the preview is no longer needed.
