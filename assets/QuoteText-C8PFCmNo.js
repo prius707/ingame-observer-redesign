@@ -1,0 +1,1 @@
+import{p as e}from"./index-BYASAJbx.js";var t=e();function n({text:e}){let n=e.split(/(\d+)/);return(0,t.jsx)(t.Fragment,{children:n.map((e,n)=>n%2==1?(0,t.jsx)(`span`,{className:`qnum`,children:e},n):e)})}export{n as t};
