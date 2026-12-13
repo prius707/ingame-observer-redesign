@@ -1,4 +1,4 @@
-import{F as e,I as t,M as n,N as r,R as i,a,p as o,r as s,s as c,t as l}from"./index-BYASAJbx.js";var u=i(),d=`Observer booking`;function f(e,t){let n=``;for(let r of e){let e=r.charCodeAt(0);n+=(e<32||e===127)&&!(t&&r===`
+import{F as e,I as t,M as n,N as r,R as i,a,p as o,r as s,s as c,t as l}from"./index-Cu_WZad1.js";var u=i(),d=`Observer booking`;function f(e,t){let n=``;for(let r of e){let e=r.charCodeAt(0);n+=(e<32||e===127)&&!(t&&r===`
 `)?` `:r}return n}function p(e,t=140){return f(e??``,!1).replace(/\s+/g,` `).trim().slice(0,t)}function m(e,t=1500){return f((e??``).replace(/\r\n?/g,`
 `),!0).trim().slice(0,t)}function h(e){let t=p(e.event,80);return t?`${d} — ${t}`:d}function g(e){let t=[`Event: ${p(e.event)}`,`Dates: ${p(e.dates)}`,`Game: ${p(e.game)}`,`Location: ${p(e.location)}`].map(e=>e.trimEnd()),n=m(e.notes);return n?`${t.join(`
 `)}\n\n${n}\n`:`${t.join(`

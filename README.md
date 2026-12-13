@@ -2,7 +2,7 @@
 
 Built output only — do not edit here. Source: the `redesign` branch of
 [prius707/ingame-observer](https://github.com/prius707/ingame-observer/tree/redesign)
-(`3a76cd8`), deployed with `bash scripts/deploy-preview.sh`.
+(`5dc1517`), deployed with `bash scripts/deploy-preview.sh`.
 
 Served at https://redesign.ingame.observer/ by GitHub Pages (branch `main`). Every page is
 `noindex`; canonical URLs point at the live site, https://ingame.observer/.
